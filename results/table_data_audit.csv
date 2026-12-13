@@ -1,0 +1,5 @@
+dataset,raw rows,raw cells,after SoH check,impossible rows (%),final rows,final cells,features,SoH min,SoH max
+NASA PCoE,2557,34,1366,0.22,1363,19,7,57.3,105.0
+NASA Randomized,947,28,902,15.3,764,25,7,33.1,103.7
+MIT,142634,189,142634,0.07,16106,188,4,74.7,101.7
+CALCE,13531,12,13531,0.24,13498,12,3,25.4,101.8

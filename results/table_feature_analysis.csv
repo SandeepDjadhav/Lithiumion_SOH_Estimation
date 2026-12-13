@@ -1,0 +1,15 @@
+dataset,feature,spearman,pearson,solo_loco_mae,rf_importance
+pcoe,CC phase,0.577,0.482,5.739,0.545
+pcoe,temp min,0.233,0.158,5.95,0.143
+pcoe,CV phase,-0.524,-0.428,6.504,0.084
+pcoe,temp avg,0.25,0.159,5.744,0.061
+pcoe,total charge,-0.201,-0.177,3.816,0.06
+pcoe,temp spread,-0.148,-0.084,7.48,0.054
+pcoe,temp max,0.254,0.194,7.116,0.052
+rand,CC phase,0.905,0.869,4.497,0.76
+rand,CV phase,-0.811,-0.785,7.369,0.111
+rand,total charge,-0.771,-0.729,7.574,0.038
+rand,temp spread,0.494,0.476,15.345,0.035
+rand,temp avg,0.114,0.124,11.608,0.023
+rand,temp min,0.014,0.088,12.114,0.017
+rand,temp max,0.21,0.202,12.21,0.016

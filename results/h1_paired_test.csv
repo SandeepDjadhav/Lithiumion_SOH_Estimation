@@ -1,0 +1,5 @@
+dataset,comparison,mean MAE difference,RF better on,Wilcoxon p
+pcoe,RandomForest vs Ridge,0.9261456777394813,14 of 18 cells,0.04827880859375
+pcoe,RandomForest vs GBM,0.11519583728837467,7 of 18 cells,0.7018814086914062
+rand,RandomForest vs Ridge,0.32701390393748947,17 of 25 cells,0.10731470584869385
+rand,RandomForest vs GBM,0.3177788082570574,16 of 25 cells,0.007370948791503906

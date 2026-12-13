@@ -1,0 +1,17 @@
+dataset,feature 1,feature 2,r
+NASA PCoE,total charge,CV phase,0.781
+NASA PCoE,CC phase,CV phase,-0.717
+NASA PCoE,CC phase,temp avg,0.8
+NASA PCoE,CC phase,temp min,0.798
+NASA PCoE,CC phase,temp max,0.762
+NASA PCoE,CV phase,temp avg,-0.753
+NASA PCoE,CV phase,temp min,-0.756
+NASA PCoE,CV phase,temp max,-0.721
+NASA PCoE,temp avg,temp min,0.999
+NASA PCoE,temp avg,temp max,0.97
+NASA PCoE,temp min,temp max,0.964
+NASA Randomized,total charge,CV phase,0.993
+NASA Randomized,CC phase,CV phase,-0.728
+NASA Randomized,temp avg,temp min,0.985
+NASA Randomized,temp avg,temp max,0.937
+NASA Randomized,temp min,temp max,0.902

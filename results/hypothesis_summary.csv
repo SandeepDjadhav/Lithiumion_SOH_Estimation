@@ -1,0 +1,8 @@
+hypothesis,key result
+H1,"MAE Random Forest 4.06 / 3.72, Ridge 4.99 / 4.05 (PCoE / Randomized)"
+H2,"Split conformal PICP 86.1% [77.4, 93.4] and 92.2% [88.8, 95.3]"
+H3,CQR PICP 77.7% / 91.4% vs split conformal 86.1% / 92.2%
+H4,"1 of 5 operating-condition arms interpretable: temp_rand_24to40 94.6% [90.3, 98.2]"
+H5,Random Forest PICP fresh only 6.0-23.2% -> range covering 79.7-90.1% (4 datasets)
+H6,4 of 5 operating-condition arms have target R² < 0
+H7,"MAE inflation from random splitting: Random Forest 2.45x / 1.24x, Ridge 1.12x / 1.05x"
